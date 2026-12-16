@@ -1,0 +1,711 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rishu Rani | JavaScript Learning Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff7f0;
+    color: #222;
+    line-height: 1.7;
+}
+
+header {
+    background: #3b1235;
+    color: white;
+    padding: 25px 8%;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+    color: #ffb454;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+nav {
+    background: #5a1e4f;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ffb454;
+}
+
+.hero {
+    background: linear-gradient(120deg, #3b1235, #a8325a);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: #ffb454;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.container {
+    width: 85%;
+    margin: 35px auto;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.section h2 {
+    color: #7a1f52;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ffb454;
+    padding-bottom: 8px;
+}
+
+.section h3 {
+    color: #a8325a;
+    margin-top: 15px;
+}
+
+pre {
+    background: #3b1235;
+    color: #ffe3c2;
+    padding: 18px;
+    border-radius: 7px;
+    overflow-x: auto;
+    margin: 12px 0;
+}
+
+.example {
+    background: #fff0e0;
+    padding: 12px;
+    border-left: 4px solid #e8743b;
+    margin: 12px 0;
+}
+
+button {
+    background: #7a1f52;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #c2416b;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    margin: 8px 0;
+}
+
+.output {
+    font-weight: bold;
+    color: #a8325a;
+    margin-top: 10px;
+}
+
+footer {
+    background: #3b1235;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width: 600px) {
+    .container {
+        width: 92%;
+    }
+
+    header h1, .hero h2 {
+        font-size: 26px;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+}
+h1, h2, h3 { font-family: Georgia, serif; }
+.hero button { color: #3b1235; }
+.hero button:hover { background: #ffd08f; }
+.section { border-top: 5px solid #e8743b; }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rishu Rani</h1>
+    <p>Lloyd Business School</p>
+    <p>Data Analyst | PGDM Business Analytics &amp; Supply Chain Management</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#intro">Introduction</a>
+    <a href="#variables">Variables</a>
+    <a href="#datatypes">Data Types</a>
+    <a href="#operators">Operators</a>
+    <a href="#conversion">Conversion</a>
+    <a href="#conditions">Conditions</a>
+    <a href="#loops">Loops</a>
+    <a href="#functions">Functions</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<div class="hero">
+    <h2>Welcome to My JavaScript Learning Portfolio</h2>
+    <p>Learning JavaScript through concepts, examples and practical tasks.</p>
+    <button onclick="document.getElementById('about').scrollIntoView()">
+        Explore My Work
+    </button>
+</div>
+
+<div class="container">
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is <b>Rishu Rani</b>. I am a Data Analyst pursuing a PGDM in Business Analytics &amp; Supply Chain Management at Lloyd Business School.</p>
+    <p>I turn raw data into useful decisions using SQL, Python and Power BI. I have two internships and customer-facing sales experience.</p>
+    <p><b>Email:</b> rishurani.work@gmail.com</p>
+    <h3>Skills</h3>
+    <ul>
+        <li>Python (Pandas, NumPy, Matplotlib), SQL (MySQL), Statistics, Data Cleaning</li>
+        <li>Power BI (DAX, Power Query), Tableau, Advanced Excel</li>
+        <li>DBMS, Data Modeling, Requirement Gathering</li>
+        <li>Communication, Stakeholder Management, Agile Fundamentals</li>
+    </ul>
+    <h3>Internship Experience</h3>
+    <p><b>Business Analytics Intern, MainCrafts Technology</b> (Jun 2026 – Aug 2026)</p>
+    <ul>
+        <li>Cleaned sales data and built KPIs and pivot tables in Excel.</li>
+        <li>Built a 5-page Power BI dashboard for a retail analytics project.</li>
+    </ul>
+    <p><b>Sales Promotion Intern, Yashraj Tata Motors</b> (Nov 2023 – Jan 2024)</p>
+    <ul>
+        <li>Standardized customer feedback capture and studied buying patterns, lifting conversion by an estimated 15%.</li>
+        <li>Maintained daily sales records, performance reports and CRM entries.</li>
+    </ul>
+    <h3>Project</h3>
+    <p><b>Social Sector AI Readiness &amp; NGO Opportunity Mapping</b> (Jun 2026): researched 10 NGOs, AI adoption trends and 17 opportunities.</p>
+    <h3>Education</h3>
+    <ul>
+        <li>PGDM, Lloyd Business School (2025 – 2027, pursuing)</li>
+        <li>BBM, Anugrah Narayan College, Patna (2021 – 2024)</li>
+        <li>Class XII, JK International School, Patna (2019 – 2021)</li>
+        <li>Class X, St. Michael’s School, Lalganj (2019)</li>
+    </ul>
+    <h3>Leadership</h3>
+    <p>Class Representative for 60+ PGDM students (2025 – Present).</p>
+    <h3>Certifications</h3>
+    <ul>
+        <li>IBM: Fundamentals of Business Analytics and Data Science (2025)</li>
+        <li>Harvard Business Impact (2026)</li>
+        <li>UKM Graduate School of Business: AI for Entrepreneurship (2026)</li>
+        <li>CESIM: Business Simulation (2025)</li>
+    </ul>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section" id="intro">
+    <h2>1. Introduction to JavaScript</h2>
+    <p>JavaScript is a programming language used to make websites interactive and dynamic. It works with HTML and CSS to create modern web applications.</p>
+
+    <h3>Uses of JavaScript</h3>
+    <ul>
+        <li>Creating interactive websites.</li>
+        <li>Form validation.</li>
+        <li>Developing web applications.</li>
+        <li>Handling user events.</li>
+        <li>Working with servers and databases.</li>
+    </ul>
+
+    <pre>
+console.log("Hello, World!");
+alert("Welcome to JavaScript");
+    </pre>
+    <button onclick="alert('Welcome to JavaScript!')">Run Example</button>
+</section>
+
+<!-- VARIABLES -->
+<section class="section" id="variables">
+    <h2>2. JavaScript Variables: var, let and const</h2>
+    <p>Variables are containers used to store data values in JavaScript.</p>
+
+    <h3>Var</h3>
+    <p>Var is used to declare variables and can be redeclared and updated.</p>
+    <pre>
+var name = "Rishu";
+var name = "Rani";
+console.log(name);
+    </pre>
+
+    <h3>Let</h3>
+    <p>Let allows a variable to be updated but not redeclared in the same scope.</p>
+    <pre>
+let age = 23;
+age = 24;
+console.log(age);
+    </pre>
+
+    <h3>Const</h3>
+    <p>Const is used for variables that cannot be reassigned.</p>
+    <pre>
+const college = "Lloyd Business School";
+console.log(college);
+    </pre>
+</section>
+
+<!-- DATA TYPES -->
+<section class="section" id="datatypes">
+    <h2>3. JavaScript Data Types</h2>
+    <p>Data types define the type of value stored in a variable.</p>
+
+    <h3>Primitive Data Types</h3>
+    <ul>
+        <li>String – Text values.</li>
+        <li>Number – Numeric values.</li>
+        <li>Boolean – True or False.</li>
+        <li>Undefined – Variable declared but no value assigned.</li>
+        <li>Null – Represents an intentional empty value.</li>
+        <li>BigInt – Large integer values.</li>
+        <li>Symbol – Unique identifiers.</li>
+    </ul>
+
+    <h3>Non-Primitive Data Types</h3>
+    <ul>
+        <li>Object</li>
+        <li>Array</li>
+        <li>Function</li>
+    </ul>
+
+    <pre>
+let name = "Rishu";
+let age = 23;
+let isStudent = true;
+let city;
+let salary = null;
+
+console.log(typeof name);
+console.log(typeof age);
+console.log(typeof isStudent);
+console.log(typeof city);
+    </pre>
+</section>
+
+<!-- OPERATORS -->
+<section class="section" id="operators">
+    <h2>4. JavaScript Operators</h2>
+    <p>Operators are symbols used to perform operations on values and variables.</p>
+
+    <h3>Arithmetic Operators</h3>
+    <p>Used for mathematical operations.</p>
+    <pre>
+let a = 10;
+let b = 5;
+
+console.log(a + b); // 15
+console.log(a - b); // 5
+console.log(a * b); // 50
+console.log(a / b); // 2
+console.log(a % b); // 0
+console.log(a ** b); // 100000
+    </pre>
+
+    <h3>Assignment Operators</h3>
+    <pre>
+let x = 10;
+x += 5;
+x -= 2;
+x *= 2;
+console.log(x);
+    </pre>
+
+    <h3>Comparison Operators</h3>
+    <pre>
+let a = 10;
+let b = 20;
+
+console.log(a == b);
+console.log(a === b);
+console.log(a != b);
+console.log(a > b);
+console.log(a < b);
+console.log(a >= b);
+    </pre>
+
+    <h3>Logical Operators</h3>
+    <pre>
+let age = 24;
+
+console.log(age > 18 && age < 30);
+console.log(age < 18 || age > 60);
+console.log(!(age > 18));
+    </pre>
+</section>
+
+<!-- CONVERSION -->
+<section class="section" id="conversion">
+    <h2>5. Type Conversion and Type Coercion</h2>
+
+    <h3>Type Conversion</h3>
+    <p>Type conversion means manually changing one data type into another.</p>
+    <pre>
+let num = "100";
+let result = Number(num);
+
+console.log(result);
+console.log(typeof result);
+    </pre>
+
+    <h3>Type Coercion</h3>
+    <p>Type coercion means JavaScript automatically converts data types during operations.</p>
+    <pre>
+let a = "10";
+let b = 5;
+
+console.log(a + b); // 105
+console.log(a - b); // 5
+    </pre>
+</section>
+
+<!-- CONDITIONS -->
+<section class="section" id="conditions">
+    <h2>6. Conditional Statements</h2>
+    <p>Conditional statements execute different blocks of code based on conditions.</p>
+
+    <h3>If Statement</h3>
+    <pre>
+let age = 20;
+
+if (age >= 18) {
+    console.log("Eligible to vote");
+}
+    </pre>
+
+    <h3>If-Else Statement</h3>
+    <pre>
+let marks = 75;
+
+if (marks >= 40) {
+    console.log("Pass");
+} else {
+    console.log("Fail");
+}
+    </pre>
+
+    <h3>Else If Statement</h3>
+    <pre>
+let marks = 85;
+
+if (marks >= 90) {
+    console.log("Grade A+");
+} else if (marks >= 75) {
+    console.log("Grade A");
+} else {
+    console.log("Grade B");
+}
+    </pre>
+
+    <h3>Switch Statement</h3>
+    <pre>
+let day = 2;
+
+switch(day) {
+    case 1:
+        console.log("Monday");
+        break;
+    case 2:
+        console.log("Tuesday");
+        break;
+    default:
+        console.log("Invalid Day");
+}
+    </pre>
+</section>
+
+<!-- LOOPS -->
+<section class="section" id="loops">
+    <h2>7. Loops in JavaScript</h2>
+    <p>Loops are used to execute a block of code repeatedly.</p>
+
+    <h3>For Loop</h3>
+    <pre>
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
+    </pre>
+
+    <h3>While Loop</h3>
+    <pre>
+let i = 1;
+
+while (i <= 5) {
+    console.log(i);
+    i++;
+}
+    </pre>
+
+    <h3>Do While Loop</h3>
+    <pre>
+let i = 1;
+
+do {
+    console.log(i);
+    i++;
+} while (i <= 5);
+    </pre>
+
+    <h3>Break Statement</h3>
+    <p>Break is used to stop a loop immediately.</p>
+    <pre>
+for (let i = 1; i <= 10; i++) {
+    if (i === 5) {
+        break;
+    }
+    console.log(i);
+}
+    </pre>
+
+    <h3>Continue Statement</h3>
+    <p>Continue skips the current iteration and moves to the next iteration.</p>
+    <pre>
+for (let i = 1; i <= 5; i++) {
+    if (i === 3) {
+        continue;
+    }
+    console.log(i);
+}
+    </pre>
+</section>
+
+<!-- FUNCTIONS -->
+<section class="section" id="functions">
+    <h2>8. Functions in JavaScript</h2>
+    <p>A function is a reusable block of code designed to perform a particular task.</p>
+
+    <h3>Function Declaration</h3>
+    <pre>
+function greet() {
+    console.log("Hello Rishu!");
+}
+
+greet();
+    </pre>
+
+    <h3>Function Parameters</h3>
+    <p>Parameters are variables listed in a function definition to receive values.</p>
+    <pre>
+function greet(name) {
+    console.log("Hello " + name);
+}
+
+greet("Rishu");
+    </pre>
+
+    <h3>Return Values</h3>
+    <p>The return statement sends a value back from a function.</p>
+    <pre>
+function add(a, b) {
+    return a + b;
+}
+
+let result = add(10, 20);
+console.log(result);
+    </pre>
+</section>
+
+<!-- PRACTICAL TASKS -->
+<section class="section" id="tasks">
+    <h2>9. Practical JavaScript Tasks</h2>
+
+    <h3>Task 1: Addition Calculator</h3>
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <br>
+    <button onclick="addNumbers()">Calculate Addition</button>
+    <p class="output" id="addResult"></p>
+
+    <h3>Task 2: Check Even or Odd</h3>
+    <input type="number" id="evenNum" placeholder="Enter a number">
+    <br>
+    <button onclick="checkEven()">Check Number</button>
+    <p class="output" id="evenResult"></p>
+
+    <h3>Task 3: Find Largest Number</h3>
+    <input type="number" id="first" placeholder="First number">
+    <input type="number" id="second" placeholder="Second number">
+    <br>
+    <button onclick="findLargest()">Find Largest</button>
+    <p class="output" id="largestResult"></p>
+
+    <h3>Task 4: Multiplication Table</h3>
+    <input type="number" id="tableNum" placeholder="Enter a number">
+    <br>
+    <button onclick="showTable()">Generate Table</button>
+    <p class="output" id="tableResult"></p>
+</section>
+
+<!-- QUIZ -->
+<section class="section" id="quiz">
+    <h2>10. JavaScript Knowledge Quiz</h2>
+
+    <p><b>1. Which keyword is used to declare a constant?</b></p>
+    <button onclick="checkAnswer(this, false)">var</button>
+    <button onclick="checkAnswer(this, false)">let</button>
+    <button onclick="checkAnswer(this, true)">const</button>
+
+    <p><b>2. Which loop executes at least once?</b></p>
+    <button onclick="checkAnswer(this, false)">for</button>
+    <button onclick="checkAnswer(this, true)">do while</button>
+    <button onclick="checkAnswer(this, false)">while</button>
+
+    <p><b>3. Which statement stops a loop?</b></p>
+    <button onclick="checkAnswer(this, true)">break</button>
+    <button onclick="checkAnswer(this, false)">continue</button>
+    <button onclick="checkAnswer(this, false)">return</button>
+
+    <p id="quizResult" class="output"></p>
+</section>
+
+</div>
+
+<footer>
+    <h3>Rishu Rani</h3>
+    <p>Lloyd Business School</p>
+    <p>Data Analyst | PGDM Business Analytics &amp; Supply Chain Management</p>
+    <p>JavaScript Learning Portfolio | 2026</p>
+</footer>
+
+<script>
+
+// Task 1: Addition Calculator
+function addNumbers() {
+    let a = Number(document.getElementById("num1").value);
+    let b = Number(document.getElementById("num2").value);
+
+    if (document.getElementById("num1").value === "" ||
+        document.getElementById("num2").value === "") {
+        document.getElementById("addResult").innerText =
+            "Please enter both numbers.";
+        return;
+    }
+
+    document.getElementById("addResult").innerText =
+        "Result: " + (a + b);
+}
+
+// Task 2: Even or Odd
+function checkEven() {
+    let num = Number(document.getElementById("evenNum").value);
+
+    if (document.getElementById("evenNum").value === "") {
+        document.getElementById("evenResult").innerText =
+            "Please enter a number.";
+    } else if (num % 2 === 0) {
+        document.getElementById("evenResult").innerText =
+            "The number is Even.";
+    } else {
+        document.getElementById("evenResult").innerText =
+            "The number is Odd.";
+    }
+}
+
+// Task 3: Largest Number
+function findLargest() {
+    let a = Number(document.getElementById("first").value);
+    let b = Number(document.getElementById("second").value);
+
+    if (document.getElementById("first").value === "" ||
+        document.getElementById("second").value === "") {
+        document.getElementById("largestResult").innerText =
+            "Please enter both numbers.";
+    } else if (a > b) {
+        document.getElementById("largestResult").innerText =
+            a + " is the largest number.";
+    } else if (b > a) {
+        document.getElementById("largestResult").innerText =
+            b + " is the largest number.";
+    } else {
+        document.getElementById("largestResult").innerText =
+            "Both numbers are equal.";
+    }
+}
+
+// Task 4: Multiplication Table
+function showTable() {
+    let num = document.getElementById("tableNum").value;
+
+    if (num === "") {
+        document.getElementById("tableResult").innerText =
+            "Please enter a number.";
+        return;
+    }
+
+    let result = "";
+
+    for (let i = 1; i <= 10; i++) {
+        result += num + " x " + i + " = " + (num * i) + "\n";
+    }
+
+    document.getElementById("tableResult").innerText = result;
+}
+
+// Quiz Function
+function checkAnswer(button, correct) {
+    let result = document.getElementById("quizResult");
+
+    if (correct) {
+        result.innerText = "Correct Answer! Well Done!";
+    } else {
+        result.innerText = "Incorrect Answer. Try Again!";
+    }
+}
+
+</script>
+
+</body>
+</html>
