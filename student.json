@@ -1,0 +1,21 @@
+
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "course": "PGDM"
+  },
+  {
+    "id": 2,
+    "name": "Amit Kumar",
+    "email": "amit@gmail.com",
+    "course": "MBA"
+  },
+  {
+    "id": 3,
+    "name": "Priya Singh",
+    "email": "priya@gmail.com",
+    "course": "BBA"
+  }
+]
