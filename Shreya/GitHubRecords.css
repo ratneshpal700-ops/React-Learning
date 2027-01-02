@@ -1,0 +1,843 @@
+
+/* ===================================
+   SHREYA'S SPACE - GITHUB COMMUNITY
+   Pastel lavender and dreamy aesthetic
+=================================== */
+
+.github-page {
+  min-height: 100vh;
+  padding: 28px 6% 35px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 5% 10%, #f6eafa 0, transparent 28%),
+    radial-gradient(circle at 95% 35%, #e9eaff 0, transparent 30%),
+    #faf8ff;
+  color: #393047;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* Top navigation */
+
+.github-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.github-back {
+  border: 1px solid #e8ddf4;
+  border-radius: 30px;
+  background: white;
+  padding: 11px 20px;
+  color: #765b91;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.github-back:hover {
+  background: #f0e8fa;
+  transform: translateX(-3px);
+}
+
+.github-top-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #9a83b4;
+  font-weight: 700;
+}
+
+/* Header */
+
+.github-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 40px auto 35px;
+}
+
+.github-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 19px;
+  background: linear-gradient(135deg, #e9dcf8, #f8e4ef);
+  color: #8565ad;
+  font-size: 30px;
+  box-shadow: 0 7px 20px #d9c9ed70;
+}
+
+.github-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  color: #a18ab8;
+}
+
+.github-header h1 {
+  margin: 12px 0;
+  font-size: clamp(32px, 5vw, 49px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -1.8px;
+}
+
+.github-header h1 span {
+  color: #9876c9;
+}
+
+.github-header p {
+  color: #888092;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Toolbar */
+
+.github-toolbar {
+  max-width: 1250px;
+  margin: 0 auto 25px;
+  padding: 13px 17px;
+  border: 1px solid #eee6f5;
+  border-radius: 14px;
+  background: #ffffffc9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.github-toolbar-info {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #82758f;
+  font-size: 12px;
+}
+
+.github-live-dot {
+  height: 8px;
+  width: 8px;
+  background: #82c9a2;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #82c9a222;
+}
+
+.github-refresh {
+  border: none;
+  border-radius: 25px;
+  padding: 10px 16px;
+  background: #eee5f8;
+  color: #795b9c;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.github-refresh:hover {
+  background: #e2d3f3;
+  transform: translateY(-2px);
+}
+
+.github-refresh:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+/* Statistics */
+
+.github-stats {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.github-stat-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 18px;
+  border-radius: 17px;
+  background: #fff;
+  border: 1px solid #eee6f5;
+  box-shadow: 0 5px 18px #8f75a510;
+}
+
+.stat-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #f3eafa;
+  font-size: 19px;
+}
+
+.github-stat-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.github-stat-card strong {
+  color: #76599b;
+  font-size: 21px;
+}
+
+.github-stat-card small {
+  color: #91889b;
+  font-size: 11px;
+}
+
+/* Section heading */
+
+.github-section-heading {
+  max-width: 1250px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.github-section-heading div > span {
+  color: #aa91c1;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.github-section-heading h2 {
+  font-size: 25px;
+  margin: 7px 0 0;
+  color: #41364e;
+}
+
+.github-decoration {
+  color: #c5a6df;
+  font-size: 20px;
+  letter-spacing: 5px;
+}
+
+/* Search */
+
+.github-search {
+  max-width: 1250px;
+  margin: 0 auto 17px;
+  height: 47px;
+  padding: 0 15px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e9e0f2;
+  border-radius: 13px;
+  background: white;
+  transition: 0.2s;
+}
+
+.github-search:focus-within {
+  border-color: #b99bd6;
+  box-shadow: 0 0 0 3px #c7afea20;
+}
+
+.github-search > span {
+  font-size: 24px;
+  color: #a58cbe;
+}
+
+.github-search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  color: #493c56;
+  font-size: 13px;
+}
+
+.github-search input::placeholder {
+  color: #b2a8bb;
+}
+
+.github-search button {
+  border: none;
+  background: transparent;
+  color: #9577b5;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Results information */
+
+.github-results-info {
+  max-width: 1250px;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #91879c;
+  font-size: 12px;
+}
+
+.github-page-label {
+  color: #8967ae;
+  font-weight: 600;
+}
+
+/* Five-column grid */
+
+.github-grid {
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 17px;
+}
+
+/* Individual cards */
+
+.github-card {
+  min-width: 0;
+  position: relative;
+  box-sizing: border-box;
+  padding: 22px 12px 17px;
+  border: 1px solid #eee5f5;
+  border-radius: 19px;
+  background: #fff;
+  text-align: center;
+  box-shadow: 0 5px 18px #9878b50b;
+  transition: transform 0.25s, box-shadow 0.25s;
+  animation: githubAppear 0.45s ease both;
+}
+
+.github-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px #9878b522;
+  border-color: #d8c4ec;
+}
+
+.github-card-number {
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  padding: 4px 8px;
+  background: #f4eefb;
+  color: #9a7db8;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.github-avatar-wrapper {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  margin: 9px auto 12px;
+}
+
+.github-avatar-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #eee4f7;
+  box-sizing: border-box;
+  background: #f0e8f7;
+}
+
+.github-avatar-dot {
+  position: absolute;
+  bottom: 3px;
+  right: 3px;
+  height: 11px;
+  width: 11px;
+  background: #85cda3;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.github-card h3 {
+  color: #493a58;
+  font-size: 14px;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.github-user-role {
+  color: #a39aaa;
+  font-size: 11px;
+  margin: 0 0 15px;
+}
+
+.github-user-id {
+  background: #faf7fd;
+  border-radius: 9px;
+  padding: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 13px;
+}
+
+.github-user-id span {
+  color: #a49aaa;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.github-user-id strong {
+  color: #8668a7;
+  font-size: 11px;
+}
+
+.github-profile-link {
+  display: block;
+  padding: 9px 7px;
+  border-radius: 9px;
+  background: #eee6f7;
+  color: #795b9c;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+.github-profile-link:hover {
+  background: #dcccED;
+  color: #634486;
+}
+
+.github-profile-link span {
+  margin-left: 4px;
+}
+
+/* Pagination */
+
+.github-pagination {
+  max-width: 1250px;
+  margin: 32px auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.pagination-button {
+  border: 1px solid #e6d9f1;
+  border-radius: 25px;
+  padding: 11px 17px;
+  background: white;
+  color: #80649e;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background: #eee5f7;
+}
+
+.pagination-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-pages {
+  display: flex;
+  gap: 8px;
+}
+
+.page-number {
+  height: 35px;
+  width: 35px;
+  border: 1px solid #e8ddf2;
+  border-radius: 11px;
+  background: white;
+  color: #876da2;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.2s;
+}
+
+.page-number.active {
+  background: #9876c9;
+  border-color: #9876c9;
+  color: white;
+}
+
+/* Loading */
+
+.github-loading {
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.github-spinner {
+  width: 38px;
+  height: 38px;
+  margin: 0 auto 20px;
+  border: 4px solid #e9def4;
+  border-top-color: #9876c9;
+  border-radius: 50%;
+  animation: githubSpin 0.8s linear infinite;
+}
+
+.github-loading h3 {
+  color: #70568d;
+  font-size: 17px;
+}
+
+.github-loading p {
+  color: #a49aaf;
+  font-size: 13px;
+}
+
+@keyframes githubSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes githubAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Error and empty state */
+
+.github-error,
+.github-empty {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 35px;
+  border-radius: 20px;
+  background: white;
+  border: 1px solid #eee5f5;
+  text-align: center;
+}
+
+.github-error > span,
+.github-empty > span {
+  color: #b18bcd;
+  font-size: 35px;
+}
+
+.github-error h3,
+.github-empty h3 {
+  color: #59466d;
+}
+
+.github-error p,
+.github-empty p {
+  color: #93889e;
+  font-size: 13px;
+}
+
+.github-error button {
+  padding: 11px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 25px;
+  background: #9876c9;
+  color: white;
+  cursor: pointer;
+}
+
+/* Footer */
+
+.github-footer {
+  max-width: 1250px;
+  margin: 55px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #eae1f2;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: #a08db4;
+  font-size: 11px;
+}
+
+/* Home page GitHub button */
+
+.github-home-button {
+  display: block;
+  margin-top: 17px;
+  padding: 13px 21px;
+  border: 1px solid #ddcbea;
+  border-radius: 30px;
+  background: #f5eefb;
+  color: #795b9b;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.github-home-button:hover {
+  background: #eaddf5;
+  transform: translateY(-3px);
+}
+
+.github-home-button span {
+  margin: 0 4px;
+}
+
+/* Responsive tablet */
+
+@media (max-width: 1050px) {
+  .github-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .github-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .github-page {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+}
+
+/* Responsive mobile */
+
+@media (max-width: 550px) {
+  .github-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .github-card {
+    padding: 18px 9px;
+  }
+
+  .github-header h1 {
+    font-size: 34px;
+  }
+
+  .github-stats {
+    gap: 8px;
+  }
+
+  .github-stat-card {
+    padding: 12px 5px;
+    gap: 6px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .github-stat-card strong {
+    font-size: 17px;
+  }
+
+  .github-stat-card small {
+    font-size: 9px;
+  }
+
+  .github-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .github-section-heading h2 {
+    font-size: 20px;
+  }
+
+  .github-decoration {
+    font-size: 14px;
+  }
+
+  .github-pagination {
+    gap: 10px;
+  }
+
+  .github-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .github-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* FIX: ENABLE SCROLLING ON GITHUB PAGE */
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body:has(.github-page) {
+  overflow-y: auto !important;
+  height: auto !important;
+}
+
+#root:has(.github-page) {
+  height: auto !important;
+  min-height: 100vh;
+  overflow: visible !important;
+}
+
+.welcome-page:has(.github-page) {
+  height: auto !important;
+  min-height: 100vh;
+  overflow: visible !important;
+}
+
+.github-page {
+  height: auto !important;
+  min-height: 100vh;
+  overflow: visible !important;
+}
+
+/* =================================
+   FULL SCREEN SEAMLESS BACKGROUND
+================================= */
+
+/* Remove the GitHub footer */
+.github-footer {
+  display: none !important;
+}
+
+/* Remove outer page restrictions */
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Make the main wrapper seamless */
+.welcome-page:has(.github-page) {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+
+/* Full-width pastel background */
+.github-page {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh !important;
+  height: auto !important;
+  margin: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 30%,
+      #fce8f5 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 100% 70%,
+      #e3efff 0%,
+      transparent 48%
+    ),
+    linear-gradient(
+      135deg,
+      #fbf0fa 0%,
+      #f9f6ff 50%,
+      #edf3ff 100%
+    ) !important;
+
+  overflow: visible !important;
+}
+
+/* Remove unwanted borders and outlines */
+.github-page,
+.github-page * {
+  outline-color: transparent;
+}
+
+.github-top,
+.github-header,
+.github-toolbar,
+.github-stats,
+.github-section-heading,
+.github-search,
+.github-results-info,
+.github-grid,
+.github-pagination {
+  box-shadow: none;
+}
+
+/* Keep cards soft, without harsh borders */
+.github-card,
+.github-stat-card,
+.github-toolbar,
+.github-search {
+  border-color: #f1eaf5 !important;
+}
+
+/* Keep navbar consistent across all pages */
+
+.welcome-page:has(.github-page) .navbar {
+  width: 88%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 25px 0;
+  box-sizing: border-box;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  position: relative;
+  z-index: 10;
+}
+
+/* Keep logo and navigation aligned */
+.welcome-page:has(.github-page) .brand {
+  margin: 0;
+}
+
+.welcome-page:has(.github-page) .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+/* Remove extra GitHub mini-header branding */
+.github-top-label {
+  display: none;
+}
